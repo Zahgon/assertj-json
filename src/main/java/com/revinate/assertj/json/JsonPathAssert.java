@@ -3,7 +3,6 @@ package com.revinate.assertj.json;
 import com.jayway.jsonpath.DocumentContext;
 import com.jayway.jsonpath.TypeRef;
 import org.assertj.core.api.*;
-
 import java.math.BigDecimal;
 import java.util.List;
 
@@ -19,7 +18,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
     }
 
     public static JsonPathAssert assertThat(DocumentContext documentContext) {
-        return new JsonPathAssert(documentContext);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -29,7 +28,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link StringAssert}
      */
     public AbstractCharSequenceAssert<?, String> jsonPathAsString(String path) {
-        return Assertions.assertThat(actual.read(path, String.class));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -39,7 +38,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link IntegerAssert}
      */
     public AbstractIntegerAssert<?> jsonPathAsInteger(String path) {
-        return Assertions.assertThat(actual.read(path, Integer.class));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -53,8 +52,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link ListAssert}
      */
     public <T> AbstractListAssert<?, ? extends List<? extends T>, T, ? extends AbstractAssert<?, T>> jsonPathAsListOf(String path, Class<T> type) {
-        return Assertions.assertThat(actual.read(path, new TypeRef<List<T>>() {
-        }));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -64,7 +62,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link BigDecimalAssert}
      */
     public AbstractBigDecimalAssert<?> jsonPathAsBigDecimal(String path) {
-        return Assertions.assertThat(actual.read(path, BigDecimal.class));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -74,7 +72,7 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link BooleanAssert}
      */
     public AbstractBooleanAssert<?> jsonPathAsBoolean(String path) {
-        return Assertions.assertThat(actual.read(path, Boolean.class));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -85,6 +83,6 @@ public class JsonPathAssert extends AbstractAssert<JsonPathAssert, DocumentConte
      * @return an instance of {@link ObjectAssert}
      */
     public AbstractObjectAssert<?, Object> jsonPath(String path) {
-        return Assertions.assertThat(actual.read(path, Object.class));
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }
